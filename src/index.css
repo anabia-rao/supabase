@@ -1,0 +1,41 @@
+body{
+  background-color: rgb(20, 20, 43);
+  color :aliceblue
+}
+
+.save-btn{
+  background-color: rgb(20, 20, 43);
+  color :aliceblue;
+  border: 1px solid aliceblue;
+  padding: 5px;
+  border-radius: 5px;
+}
+.save-btn:hover{
+  background-color: aliceblue;
+  color :rgb(20, 20, 43);
+  border: 1px solid aliceblue;
+  padding: 5px;
+  border-radius: 5px;
+}
+.sign{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(217, 217, 230);
+}
+.password-list{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(217, 217, 230);
+}
+.password-item{
+  background-color: rgb(20, 20, 43);
+  color :aliceblue;
+  border: 1px solid aliceblue;
+  padding: 5px;
+  border-radius: 5px;
+  margin: 5px;
+}
